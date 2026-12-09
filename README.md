@@ -4,6 +4,8 @@
 
 **[Скачать DockMosaic 2.64](https://github.com/CRCError111/DockMosaic/releases/download/v2.64/DockMosaic-2.64.exe)**  · [Все выпуски](https://github.com/CRCError111/DockMosaic/releases)
 
+![DockMosaic на двух мониторах с нижними доками и боковыми виджетами](images/dockmosaic-cover.png)
+
 Программа работает в Windows 10 и 11. Для запуска нужен .NET Framework 4.8. Скачайте файл `DockMosaic-2.64.exe` из раздела **Assets** и откройте двойным щелчком.
 
 На учебных иллюстрациях вымышленные данные. Вид и порядок кнопок зависят от темы и настроек.
