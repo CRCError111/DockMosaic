@@ -2,7 +2,7 @@
 
 Работаете в удалённом сеансе на одном мониторе, а на втором открыты браузер и переписка? Нажмите кнопку в левом верхнем углу и выберите нужное окно из второго ряда. Если нужно передать документ с одного экрана на другой, оставьте его на общей файловой полке.
 
-**[Скачать установщик для Windows 10 и 11](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/DockMosaic-Setup-2.67.exe)** · [Руководство в PDF](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/DockMosaic-UserGuide-2.67.pdf) · [Что изменилось](https://github.com/CRCError111/DockMosaic/releases/tag/v2.67) · [Все версии](https://github.com/CRCError111/DockMosaic/releases)
+**[Скачать установщик для Windows 10 и 11](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/DockMosaic-Setup-2.67.exe)** · [▶ Смотреть видео (26 с)](#два-монитора) · [Руководство в PDF](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/DockMosaic-UserGuide-2.67.pdf) · [Что изменилось](https://github.com/CRCError111/DockMosaic/releases/tag/v2.67) · [Все версии](https://github.com/CRCError111/DockMosaic/releases)
 
 ![DockMosaic на двух мониторах с нижними доками и боковыми виджетами](images/dockmosaic-cover.png)
 
@@ -22,6 +22,12 @@ DockMosaic заменяет панель задач Windows на каждом э
 **Проверка загрузки.** В папке с установщиком откройте PowerShell и выполните `Get-FileHash .\DockMosaic-Setup-2.67.exe -Algorithm SHA256`. Сравните результат со строкой установщика в [SHA256SUMS.txt](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/SHA256SUMS.txt).
 
 ## Два монитора
+
+**Одна полка на два экрана** · [Скачать видео в Full HD (MP4, 26 секунд, 7,3 МБ)](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/DockMosaic-2.67.mp4)
+
+В верхнем доке видны окна обоих мониторов. В ролике мы кладём документ на полку слева и копируем его в папку справа. Оригинал остаётся в исходной папке.
+
+[![Как скопировать документ с одного монитора на другой через файловую полку DockMosaic](images/2.67/two-monitors.gif)](https://github.com/CRCError111/DockMosaic/releases/download/v2.67/DockMosaic-2.67.mp4)
 
 У каждого экрана свой нижний док. В нём видны окна этого монитора и закреплённые программы. Нажмите значок для перехода к окну. Повторный щелчок по активному окну сворачивает его. Если в группе несколько окон, можно разделить их на отдельные значки или перенести одно окно через его меню.
 
